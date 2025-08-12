@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "889415135637",
+    "project_id": "echobridge-907ce",
+    "storage_bucket": "echobridge-907ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889415135637:android:7d116d64a8a46fd228069c",
+        "android_client_info": {
+          "package_name": "com.example.echobridge"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889415135637-sft7mkpo501cmhh1u68d2uhpf1emhao7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.echobridge",
+            "certificate_hash": "a2b52bde85983ba545f347a3a49628831c3f48bb"
+          }
+        },
+        {
+          "client_id": "889415135637-rfmnflakua89q32o2c0p77va5q1e444d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPdMGnx8IhwTNG1RRpuZe4VG7HFHTWBLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889415135637-rfmnflakua89q32o2c0p77va5q1e444d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "889415135637-j2q3fn5aiv6p06apt7ed6ge0hkjssfpg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.echobridge"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
